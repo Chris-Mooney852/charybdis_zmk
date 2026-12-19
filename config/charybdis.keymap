@@ -145,7 +145,7 @@
 &trans  &trans              &trans    &trans     &trans         &trans            &trans       &trans        &trans        &trans     &trans    &trans
 &trans  &kp EXCLAMATION  &kp AT    &kp POUND  &kp DLLR       &kp DE_PERCENT    &kp MINUS    &kp N7        &kp N8        &kp N9     &trans    &trans
 &trans  &kp CARET   &kp AMPS  &kp ASTRK  &kp LBRC       &kp LBKT          &kp PLUS  &kp NUMBER_4  &kp NUMBER_5  &kp N6     &kp RBRC  &kp RBKT
-&trans  &trans              &trans    &kp NUBS   &kp PIPE       &trans            &kp EQUAL    &kp DE_N1     &kp DE_N2     &kp DE_N3  &kp DOT   &trans
+&trans  &trans              &trans    &kp BACKSLASH   &kp PIPE       &trans            &kp EQUAL    &kp DE_N1     &kp DE_N2     &kp DE_N3  &kp DOT   &trans
                                       &trans     &kp BACKSPACE  &trans            &trans       &kp DE_N0
                                                  &trans         &trans            &trans
             >;
